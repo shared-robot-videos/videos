@@ -29,7 +29,7 @@ main { max-width: 1120px; margin: 0 auto; padding: var(--s7) var(--s5) var(--s8)
 h1, h2, h3 { text-wrap: balance; overflow-wrap: break-word; min-width: 0; font-weight: 650; color: var(--ink); }
 h1 { font-size: clamp(1.75rem, 3.2vw, 2.5rem); line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 var(--s4); }
 h1 .t1, h1 .t2 { display: block; }
-h1 .t2 { font-size: clamp(1.05rem, 2.4vw, 1.625rem); line-height: 1.25; letter-spacing: -0.01em; margin-top: 0.35em; }
+h1 .t2 { font-size: clamp(1.05rem, 2.2vw, 1.5rem); line-height: 1.25; letter-spacing: -0.01em; margin-top: 0.35em; }
 h2 { font-size: 1.5rem; line-height: 1.2; letter-spacing: -0.012em; margin: 0 0 var(--s3); }
 h3 { font-size: 1.0625rem; line-height: 1.35; margin: 0 0 var(--s2); }
 p { margin: 0 0 var(--s3); text-wrap: pretty; }
@@ -37,16 +37,18 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em
 a:hover { color: var(--a); }
 a:focus-visible, button:focus-visible, video:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 4px; }
 header { padding-bottom: var(--s6); border-bottom: 1px solid var(--line); margin-bottom: var(--s7); }
-.lede { font-size: 1.125rem; line-height: 1.55; max-width: 62ch; }
-.note { font-size: 0.875rem; color: var(--muted); max-width: 70ch; margin-top: var(--s4); }
+.lede { font-size: 1.125rem; line-height: 1.55; }
+.note { font-size: 0.875rem; color: var(--muted); margin-top: var(--s4); }
 section { margin-bottom: var(--s8); }
-.overview p, .sit, .rule { max-width: 70ch; }
+.lede, .note, .overview p, .sit, .rule { max-width: none; text-wrap: pretty; }
 .rule { font-size: 0.875rem; color: var(--muted); }
 .rule b { color: var(--ink); font-weight: 600; }
 table { border-collapse: collapse; width: 100%; }
 th, td { text-align: left; vertical-align: top; padding: var(--s2) var(--s3); border-bottom: 1px solid var(--line); }
 thead th { font-size: 0.8125rem; color: var(--muted); font-weight: 500; }
-.matrix { max-width: 760px; font-size: 0.9375rem; margin-top: var(--s4); }
+.matrix { max-width: none; font-size: 0.9375rem; margin-top: var(--s4); }
+.matrix { table-layout: fixed; }
+.matrix thead th:first-child { width: 40%; }
 .matrix tbody th { font-weight: 500; }
 .matrix td.dim, .scripts th small { color: var(--muted); }
 .vid { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: var(--s5); padding: var(--s5) 0; border-top: 1px solid var(--line); }
